@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://athiraravindran.github.io/europe-sightseeing-notes/sitemap.xml
